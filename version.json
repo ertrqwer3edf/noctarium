@@ -1,0 +1,14 @@
+{
+    "version":  "0.1.0-alpha",
+    "sha256":  "d999302bc5dc4402448d9703e4ebd01aaf1c0f088779e2fb22f02fdbc5612d31",
+    "cambios":  [
+                    "Editor: vista de lectura con Markdown, menú /, tablas, avisos, imágenes, secciones plegables, enlaces a una parte de otra nota e inclusión de notas.",
+                    "Lienzos sin bordes y mapas mentales, con notas, imágenes, formas, dibujo y flechas. Entran y salen como JSON Canvas.",
+                    "Atlas: mapa de tus notas en 2D y 3D.",
+                    "Colecciones: tipos con campos, fórmulas y siete vistas.",
+                    "Tareas con fechas, repetición y prioridad; calendario, diario, hábitos y temporizador.",
+                    "Repaso con tarjetas escritas dentro de tus notas (FSRS).",
+                    "Notas privadas cifradas con una clave.",
+                    "Traer y llevar: Markdown, páginas web y CSV."
+                ]
+}
